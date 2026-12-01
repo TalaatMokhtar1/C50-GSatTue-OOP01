@@ -128,4 +128,31 @@ namespace Assignment5
     }
     #endregion
 
+
+    #region Question 5
+    // 5 - Create a DeliveryCenter struct with a private Shipment[10] array and AddShipment() method
+    internal struct DeliveryCenter
+      {
+          private Shipment[] shipments;
+            private int count;
+
+        public DeliveryCenter()
+        {
+              shipments = new Shipment[10];
+            count = 0;
+        }
+
+          public bool AddShipment(Shipment shipment)
+        {
+           if (count >= shipments.Length)
+            {
+                return false;
+            }
+
+              shipments[count] = shipment;
+            count++;
+             return true;
+        }
+    }
+    #endregion
 }
