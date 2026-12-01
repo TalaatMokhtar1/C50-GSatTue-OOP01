@@ -21,6 +21,24 @@
             // فالاتنين بيشاوروا على نفس الـ object، وأي تعديل على بياناته
 
             #endregion
+
+            #region  Question 2
+
+            // a) Identify at least three problems with this design from an encapsulation perspective.
+            // b) How can private fields and public properties improve this design
+
+            // a) مشاكل ال Encapsulation:
+            // 1- مفيش Validation: ممكن نحط قيم غلط زي Weight = -5 أو Description فاضية.
+            // 2- مفيش Access Control: أي حد يقدر يقرأ ويعدّل الـ public fields مباشرة.
+            // 3- مفيش Data Hiding: البيانات الداخلية مكشوفة، وده بيصعّب التعديل مستقبلاً.
+
+            // b) تحسين التصميم باستخدام private fields و public properties:
+            // 1- Validation: نتحقق من القيم في set قبل تخزينها ونرفض القيم الغلط.
+            // 2- Access Control: نتحكم في القراءة والتعديل باستخدام get و set، زي get بس أو private set.
+            // 3- Data Hiding: نقدر نضيف شروط أو نحسب قيم زي EstimatedCost من غير ما نأثر على الكود الخارجي.
+
+
+            #endregion
         }
     }
 }
